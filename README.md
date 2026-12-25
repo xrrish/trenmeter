@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Trenmeter
 
 ![The front page, with a large Trenmeter masthead and the lead story](docs/cover.jpg)
