@@ -17,6 +17,13 @@ Situs berita teknologi, AI, dan bisnis digital. Setiap berita diberi skor 1 samp
 | ![Halaman artikel dengan judul besar](docs/article.jpg) | ![Halaman penjelasan empat skor](docs/score.jpg) |
 | Waktu baca, tombol berbagi, dan daftar isi | Dari "bagus untuk diketahui" sampai "bertindak" |
 
+| Skor | Arti |
+|---|---|
+| 1, Info | Bagus untuk diketahui, tidak perlu ditindaklanjuti |
+| 2, Perlu tahu | Mungkin berpengaruh nanti |
+| 3, Penting | Berpengaruh ke usaha atau dompet dalam waktu dekat |
+| 4, Bertindak | Ada tenggat atau risiko nyata |
+
 - Tema WordPress buatan sendiri bergaya Swiss, tanpa page builder
 - Plugin buatan sendiri untuk skor berita, advertorial, slot iklan, pelanggan newsletter, dan statistik baca
 - Berjalan di server sendiri
